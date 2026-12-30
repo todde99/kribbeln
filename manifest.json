@@ -1,1 +1,21 @@
-{"name":"Kribbeln – Digitaler Spielzettel","short_name":"Kribbeln","start_url":"./","scope":"./","display":"standalone","background_color":"#ffffff","theme_color":"#a21caf","icons":[{"src":"icon.png","sizes":"192x192","type":"image/png"},{"src":"icon512.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "Würfelblock – Digitale Spielzettel",
+  "short_name": "Würfelblock",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#a21caf",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

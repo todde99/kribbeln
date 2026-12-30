@@ -8,20 +8,15 @@
   "theme_color": "#a21caf",
   "icons": [
     {
+      "src": "apple-touch-icon-v211.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
       "src": "wuerfelblock.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
-    },
-    {
-      "src": "icon.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "icon512.png",
-      "sizes": "512x512",
-      "type": "image/png"
     }
   ]
 }
